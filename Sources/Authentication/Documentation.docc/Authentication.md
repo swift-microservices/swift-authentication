@@ -17,7 +17,7 @@ gRPC and Hummingbird adapters bind the resulting principal. mTLS secures service
 connections, and user JWTs authenticate users. User handlers require the identity and pass it to
 the owning use case for authorization. Internal operations accept business input directly.
 
-## Example
+### Example
 
 A transport binds the principal; a handler reads it. An application usually spells the lookup
 once:
